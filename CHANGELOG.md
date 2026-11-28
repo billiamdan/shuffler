@@ -7,6 +7,8 @@ This changlog uses the [ISO 8601 date format](https://www.iso.org/iso-8601-date-
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-11-28
+
 ### Added
 
 * Shuffler, a native macOS app (Swift 6, SwiftUI) that copies music to the iPod, manages playlists
@@ -132,7 +134,8 @@ This changlog uses the [ISO 8601 date format](https://www.iso.org/iso-8601-date-
 
 * Original release by ikelos
 
-[Unreleased]: https://github.com/nims11/IPod-Shuffle-4g/compare/1.5.1...HEAD
+[Unreleased]: https://github.com/billiamdan/shuffler/compare/v2.0.0...HEAD
+[2.0.0]: https://github.com/billiamdan/shuffler/releases/tag/v2.0.0
 [1.5.1]: https://github.com/nims11/IPod-Shuffle-4g/compare/v1.5...1.5.1
 [1.5.0]: https://github.com/nims11/IPod-Shuffle-4g/compare/v1.4...v1.5
 [1.4.0]: https://github.com/nims11/IPod-Shuffle-4g/compare/v1.3...v1.4
